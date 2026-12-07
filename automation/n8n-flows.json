@@ -1,0 +1,86 @@
+{
+  "_note": "Flow specification, not an importable n8n export. Build each flow in n8n using these steps. Node names map to n8n nodes (Webhook, Set, IF, HTTP Request, Wait, Schedule). Credentials are referenced by name only and must be created in n8n. Nothing is connected until each service is approved and connected.",
+  "flows": [
+    {
+      "id": "lead_captured",
+      "trigger": "Webhook POST /leads (site form, calculator, audit page, Manus import)",
+      "steps": [
+        "Validate payload: email, source, industry required.",
+        "Run checkEmail (lead-scoring/score.js). Reject free and role-based addresses into a review queue.",
+        "Upsert contact in CRM (HubSpot or Airtable). Match on email to prevent duplicates.",
+        "Tag source and industry.",
+        "Check suppression list. If opted out, stop.",
+        "Run scoreLead (lead-scoring/score.js) and store score and tier.",
+        "IF tier = hot: alert sales owner, create call task due within 24 hours.",
+        "IF tier = nurture or low: enqueue nurture_cold_or_calculator (automation/sequences.json)."
+      ],
+      "credentials": ["CRM", "Brevo"]
+    },
+    {
+      "id": "audit_booked",
+      "trigger": "Google Calendar event created with audit tag",
+      "steps": [
+        "Create or update CRM deal stage to Audit booked.",
+        "Send audit_booked confirmation immediately.",
+        "Wait until 24 hours before, send reminder.",
+        "Wait until 1 hour before, send reminder with meeting link.",
+        "Send pre-call questionnaire."
+      ],
+      "credentials": ["Google Calendar", "Brevo", "CRM"]
+    },
+    {
+      "id": "audit_no_show",
+      "trigger": "Calendar event ends with attendee status = no-show (set by staff)",
+      "steps": [
+        "Wait 2 hours.",
+        "Send audit_no_show rebooking email.",
+        "IF second no-show: move contact to nurture_cold_or_calculator and stop rebooking."
+      ],
+      "credentials": ["Google Calendar", "Brevo", "CRM"]
+    },
+    {
+      "id": "post_audit",
+      "trigger": "CRM stage changed to Audit completed",
+      "steps": [
+        "Send post_audit day-0 email within 1 hour.",
+        "Wait 2 days, send proposal email.",
+        "Wait 5 days, send case study only if an approved case study exists (otherwise skip)."
+      ],
+      "credentials": ["Brevo", "CRM"]
+    },
+    {
+      "id": "won_onboarding",
+      "trigger": "CRM stage changed to Won",
+      "steps": [
+        "Send onboarding welcome.",
+        "Wait 7 days, send check-in."
+      ],
+      "credentials": ["Brevo", "CRM"]
+    },
+    {
+      "id": "lost_reengagement",
+      "trigger": "Schedule daily 09:00 local; select contacts with stage Lost or no response and last contact 90 days ago",
+      "steps": [
+        "Send lost re-engagement email once.",
+        "Record send date so the contact is not emailed again for 90 days."
+      ],
+      "credentials": ["Brevo", "CRM"]
+    },
+    {
+      "id": "unsubscribe_and_bounce",
+      "trigger": "Brevo webhook: unsubscribe, hard bounce or spam complaint",
+      "steps": [
+        "Add email to suppression list in CRM.",
+        "Stop all active sequences for that contact.",
+        "Never re-add a suppressed contact from any import."
+      ],
+      "credentials": ["Brevo", "CRM"]
+    }
+  ],
+  "global_rules": [
+    "Check the suppression list before every send.",
+    "Every send is logged with source, date and sequence name.",
+    "Replies stop the active sequence.",
+    "WhatsApp messages only to opted-in contacts, using approved templates for first contact, max 2 per week."
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "site": {
+    "name": "Auredux",
+    "url": "https://www.auredux.com",
+    "tagline": "Intelligence beyond operations",
+    "auditPath": "/ai-audit",
+    "partner": "In partnership with NorthStar"
+  },
+  "pages": [
+    {
+      "path": "/ai-receptionist",
+      "title": "AI Receptionist for Business | Auredux",
+      "description": "An AI receptionist that answers calls and enquiries 24/7, qualifies callers and books appointments. Start with a free AI audit.",
+      "h1": "An AI receptionist that never misses a call",
+      "intro": "Calls and enquiries that arrive after hours, during busy periods or while your team is with a customer are often lost. Auredux builds an AI receptionist that answers, qualifies and books, then hands the conversation to your team with a summary.",
+      "problem": "Each missed call is a missed booking or sale. Staff cannot answer every call, and voicemail rarely converts.",
+      "workflow": ["A call or enquiry comes in (phone, website form or WhatsApp).", "The AI receptionist answers, asks the qualifying questions and checks availability.", "A booking is created, or the enquiry is routed to the right person with a summary.", "Follow-up reminders and confirmations go out automatically."],
+      "example": "Example to be replaced with a documented client result once one is approved for publication.",
+      "cost": "Pricing is set after the free AI audit. Auredux starts with a fixed-price pilot workflow, typically 1 to 2 weeks.",
+      "faqs": [
+        {"q": "Will the AI receptionist sound robotic?", "a": "Scripts and tone are written around your business and reviewed with you before go-live. Callers can always be handed to a person."},
+        {"q": "Does it connect to our calendar?", "a": "It can connect to Google Calendar and other booking tools. The integration is confirmed during the audit."},
+        {"q": "Is our data safe?", "a": "Only the data needed for the workflow is used. Health and personal data are handled with extra care and kept out of messages where possible."}
+      ]
+    },
+    {
+      "path": "/ai-lead-generation",
+      "title": "AI Lead Qualification and Follow-up | Auredux",
+      "description": "Qualify leads automatically, score them and follow up within minutes, so your team only speaks to people ready to buy. Book a free AI audit.",
+      "h1": "Qualified leads without manual follow-up",
+      "intro": "Most enquiries go cold because nobody follows up quickly or consistently. Auredux automates lead capture, qualification, scoring and nurture, and alerts your team when a lead is ready for a call.",
+      "problem": "Slow replies, inconsistent qualification and lost spreadsheets cost pipeline. Sales time is spent on leads that were never a fit.",
+      "workflow": ["Each lead is captured from your forms, calculator or audit page.", "The lead is enriched, tagged by source and industry, and scored.", "High-scoring leads trigger an alert and a same-day call. Others enter a nurture sequence.", "Replies stop the sequence and move the lead to your CRM."],
+      "example": "Example to be replaced with a documented client result once one is approved for publication.",
+      "cost": "Pricing is set after the free AI audit, with a fixed-price pilot first.",
+      "faqs": [
+        {"q": "Which CRM do you use?", "a": "HubSpot or Airtable, depending on what you already run. We recommend one source of truth."},
+        {"q": "How is a lead scored?", "a": "By industry fit, business size, online booking or WhatsApp use, and engagement such as visiting the pricing or audit page and opening emails."},
+        {"q": "Do you only email people who opted in?", "a": "Yes. Marketing email is sent only where there is a lawful basis, and every message includes an unsubscribe link."}
+      ]
+    },
+    {
+      "path": "/whatsapp-automation",
+      "title": "WhatsApp Automation for Business | Auredux",
+      "description": "WhatsApp replies, bookings, reminders and follow-ups, automated for small businesses. Only opted-in contacts receive messages. Book a free AI audit.",
+      "h1": "Replies and bookings on WhatsApp, handled automatically",
+      "intro": "Customers expect fast answers on WhatsApp. Auredux builds workflows that answer common questions, take bookings and send reminders, with a human handover when needed.",
+      "problem": "Messages pile up outside working hours, and bookings are made by hand, which leads to double-booking and no-shows.",
+      "workflow": ["A customer messages your WhatsApp number.", "Common questions are answered from approved content.", "Bookings are created and confirmed, with reminders 24 hours and 1 hour before.", "Anything unusual is passed to a person with the conversation attached."],
+      "example": "Example to be replaced with a documented client result once one is approved for publication.",
+      "cost": "Pricing is set after the free AI audit. WhatsApp message costs are billed by Meta and shown separately.",
+      "faqs": [
+        {"q": "Can you message people who have not opted in?", "a": "No. Messages go only to contacts who have opted in, and first contact uses approved templates."},
+        {"q": "What happens if the bot cannot answer?", "a": "The conversation is handed to a person with the full history."},
+        {"q": "Does it work with our booking tool?", "a": "It can connect to common booking tools and calendars. This is confirmed during the audit."}
+      ]
+    },
+    {
+      "path": "/industries/dental-clinics",
+      "title": "AI for Dental Clinics: Receptionist and Recall | Auredux",
+      "description": "AI for dental clinics: missed-call text-back, appointment reminders and recall campaigns that keep chairs full. Book a free AI audit.",
+      "h1": "AI for dental clinics: fewer missed calls, fuller diaries",
+      "intro": "Dental practices lose bookings to missed calls and patients who never come back for recall. Auredux automates text-back, reminders and recall, with no patient data in messages.",
+      "problem": "Reception is busy with patients at the desk, so calls go unanswered. Recall lists are updated by hand and often out of date.",
+      "workflow": ["A missed call triggers an instant text-back with booking options.", "Appointment reminders reduce no-shows.", "Recall reminders go to patients due for a check-up, from an approved list.", "Staff see a summary of every automated conversation."],
+      "example": "Example to be replaced with a documented client result once one is approved for publication.",
+      "cost": "Pricing is set after the free AI audit.",
+      "faqs": [
+        {"q": "Do messages include patient health information?", "a": "No. Messages contain only the appointment details needed, and no clinical information."},
+        {"q": "Does it work with our practice software?", "a": "This is confirmed during the audit. Common options include calendar-based booking."},
+        {"q": "Can patients opt out?", "a": "Yes. Every message includes an opt-out, and opt-outs are respected immediately."}
+      ]
+    },
+    {
+      "path": "/industries/restaurants",
+      "title": "Restaurant WhatsApp Reservations Automation | Auredux",
+      "description": "Restaurant reservations on WhatsApp, with automated confirmations, reminders and review requests. Book a free AI audit.",
+      "h1": "Restaurant reservations and reviews, on WhatsApp",
+      "intro": "Reservations and enquiries arrive across phone, WhatsApp and web. Auredux brings them into one flow, confirms bookings and asks happy guests for a review.",
+      "problem": "Staff juggle the phone and the kitchen. Reservations are written down by hand, and no-shows leave empty tables.",
+      "workflow": ["A reservation request arrives on WhatsApp or the website.", "Availability is checked and the booking is confirmed.", "A reminder is sent before the visit.", "After the visit, an opt-in review request is sent."],
+      "example": "Example to be replaced with a documented client result once one is approved for publication.",
+      "cost": "Pricing is set after the free AI audit. A packaged offer may be available for single-site restaurants.",
+      "faqs": [
+        {"q": "Can guests book outside opening hours?", "a": "Yes. Requests are taken at any time and confirmed against your availability."},
+        {"q": "Do you send review requests to everyone?", "a": "Only to guests who opted in to messages."},
+        {"q": "Does it replace our booking system?", "a": "It can work alongside your existing system. This is confirmed during the audit."}
+      ]
+    },
+    {
+      "path": "/ai-audit",
+      "title": "Free AI Business Audit | Auredux",
+      "description": "Book a free AI audit. We map your current workflows, find the time sinks and show where automation pays off, in 30 minutes.",
+      "h1": "Free AI audit: find where automation saves your team time",
+      "intro": "In a 30-minute call we review how your business handles calls, enquiries, bookings and follow-up. You leave with a workflow map and a savings estimate, with no obligation.",
+      "problem": "Most teams know something is slow but not which step to fix first. The audit shows the highest-value starting point.",
+      "workflow": ["Current process review (5 minutes).", "The top three time sinks (10 minutes).", "Workflow map on screen (10 minutes).", "Price and next step (5 minutes). A written summary follows the same day."],
+      "example": "The audit output is a workflow map and savings estimate. Client examples are shared only with permission.",
+      "cost": "The audit is free. The pilot is a fixed price, 1 to 2 weeks.",
+      "faqs": [
+        {"q": "What do I need to prepare?", "a": "A rough view of how enquiries and bookings are handled today. No data needs to be shared before the call."},
+        {"q": "Is there any obligation?", "a": "No. You get the workflow map and the estimate whether or not you go ahead."},
+        {"q": "How long until results?", "a": "A single pilot workflow typically takes 1 to 2 weeks to deliver."}
+      ]
+    }
+  ]
+}

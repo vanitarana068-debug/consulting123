@@ -1,0 +1,15 @@
+{
+  "name": "auredux-growth-system",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Site pages, lead scoring and automation specs for the Auredux growth system",
+  "scripts": {
+    "build": "node site/build.js",
+    "test": "node --test lead-scoring/",
+    "check": "node scripts/check.js",
+    "all": "npm run build && npm test && npm run check"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

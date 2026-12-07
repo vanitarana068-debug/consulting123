@@ -1,0 +1,59 @@
+{
+  "_note": "Email drafts from the growth plan. Placeholders in [BRACKETS] must be filled before any send. Nothing here is sent automatically until Brevo is connected, the sender domain is verified and a human approves the copy. Every marketing email needs the business postal address and a working unsubscribe link.",
+  "footer": "[BUSINESS NAME] · [POSTAL ADDRESS] · Unsubscribe: [UNSUBSCRIBE_URL]",
+  "rules": {
+    "plainText": true,
+    "oneCtaPerEmail": true,
+    "subjectMaxChars": 50,
+    "sendWindow": "09:00-11:00 recipient local time",
+    "stopOn": ["reply", "booking", "unsubscribe", "bounce"]
+  },
+  "nurture_cold_or_calculator": [
+    {
+      "day": 0,
+      "subject": "Your automation estimate: [X] hours a month",
+      "body": "Hi [FIRST_NAME],\n\nBased on the numbers you entered, your team could recover about [X] hours a month from repetitive enquiry and booking work.\n\nSee the breakdown and book a 30-minute audit to check it against your workflow:\n[AUDIT_URL]\n\n[SIGNATURE]\n\n[FOOTER]"
+    },
+    {
+      "day": 2,
+      "subject": "The 3 enquiries your team is losing after hours",
+      "body": "Hi [FIRST_NAME],\n\nMost businesses lose enquiries in three places: calls after hours, WhatsApp messages left unanswered, and leads that never get a same-day follow-up.\n\nWhich of these is costing you the most? A short audit will show you.\n[AUDIT_URL]\n\n[SIGNATURE]\n\n[FOOTER]"
+    },
+    {
+      "day": 5,
+      "subject": "How [CASE_STUDY_CLIENT] handled it",
+      "body": "Hi [FIRST_NAME],\n\n[PLACEHOLDER: insert a case study with real, approved numbers. Do not send this email until real results are available. Remove this email from the sequence if none exist.]\n\n[AUDIT_URL]\n\n[SIGNATURE]\n\n[FOOTER]"
+    },
+    {
+      "day": 9,
+      "subject": "Will this work with our CRM and WhatsApp?",
+      "body": "Hi [FIRST_NAME],\n\nA common question. The short answer is yes for most setups, and the audit confirms the details for your stack, including [CRM] and WhatsApp.\n\n[AUDIT_URL]\n\n[SIGNATURE]\n\n[FOOTER]"
+    },
+    {
+      "day": 14,
+      "subject": "A free audit slot, 15 or 30 minutes",
+      "body": "Hi [FIRST_NAME],\n\nIf you would like to talk, there are free audit slots this week. A 15-minute call is also possible.\n\n[AUDIT_URL]\n\n[SIGNATURE]\n\n[FOOTER]"
+    }
+  ],
+  "audit_booked": [
+    {"trigger": "booking confirmed", "timing": "immediately", "subject": "Your audit is booked for [DATE]", "body": "Hi [FIRST_NAME],\n\nYour free AI audit is confirmed for [DATE] at [TIME].\n\nPlease reply with a short description of how enquiries and bookings are handled today.\n\n[SIGNATURE]\n\n[FOOTER]"},
+    {"trigger": "audit booked", "timing": "24 hours before", "subject": "Reminder: your audit is tomorrow", "body": "Hi [FIRST_NAME],\n\nReminder: your audit is tomorrow at [TIME]. [CALENDAR_LINK]\n\n[SIGNATURE]\n\n[FOOTER]"},
+    {"trigger": "audit booked", "timing": "1 hour before", "subject": "Your audit starts in one hour", "body": "Hi [FIRST_NAME],\n\nYour audit starts at [TIME]. Join here: [MEETING_LINK]\n\n[SIGNATURE]\n\n[FOOTER]"}
+  ],
+  "audit_no_show": [
+    {"trigger": "no-show", "timing": "2 hours after missed slot", "subject": "Missed you today", "body": "Hi [FIRST_NAME],\n\nWe missed you at today's audit. Here is a link to pick another time: [REBOOK_URL]\n\n[SIGNATURE]\n\n[FOOTER]"},
+    {"trigger": "second no-show", "timing": "immediately", "action": "move contact to nurture_cold_or_calculator, no further rebooking emails"}
+  ],
+  "post_audit": [
+    {"trigger": "audit completed", "timing": "within 1 hour", "subject": "Your workflow map and savings estimate", "body": "Hi [FIRST_NAME],\n\nThank you for your time. Attached is your workflow map and savings estimate: [SUMMARY_LINK]\n\nThe next step is a fixed-price pilot of one workflow, typically 1 to 2 weeks.\n\n[SIGNATURE]\n\n[FOOTER]"},
+    {"trigger": "audit completed", "timing": "day 2", "subject": "Your proposal", "body": "Hi [FIRST_NAME],\n\nYour proposal is here: [PROPOSAL_LINK]\n\n[SIGNATURE]\n\n[FOOTER]"},
+    {"trigger": "audit completed", "timing": "day 5", "subject": "[PLACEHOLDER: case study subject]", "body": "[PLACEHOLDER: approved case study only]\n\n[SIGNATURE]\n\n[FOOTER]"}
+  ],
+  "won": [
+    {"trigger": "deal won", "timing": "immediately", "subject": "Welcome to [BUSINESS NAME] onboarding", "body": "Hi [FIRST_NAME],\n\nWelcome. Your onboarding starts with [ONBOARDING_STEP_1].\n\n[SIGNATURE]\n\n[FOOTER]"},
+    {"trigger": "deal won", "timing": "7 days", "subject": "How is the pilot going?", "body": "Hi [FIRST_NAME],\n\nA quick check-in after your first week. Reply with anything that needs changing.\n\n[SIGNATURE]\n\n[FOOTER]"}
+  ],
+  "lost": [
+    {"trigger": "lost or no response", "timing": "90 days after last contact", "subject": "Still thinking about automation?", "body": "Hi [FIRST_NAME],\n\nIt has been a few months since we spoke. If your priorities have changed, let us know. If not, the free audit is still open: [AUDIT_URL]\n\n[SIGNATURE]\n\n[FOOTER]"}
+  ]
+}
