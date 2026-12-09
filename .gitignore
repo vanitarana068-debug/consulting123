@@ -3,3 +3,6 @@ site/dist/
 .env
 .env.*
 *.log
+
+.env.*
+!.env.example

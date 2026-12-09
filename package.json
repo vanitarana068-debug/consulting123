@@ -7,6 +7,7 @@
     "build": "node site/build.js",
     "test": "node --test lead-scoring/",
     "check": "node scripts/check.js",
+    "connections": "node scripts/check-connections.js",
     "all": "npm run build && npm test && npm run check"
   },
   "engines": {
